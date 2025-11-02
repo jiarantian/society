@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computing for Good</title>
+
+  <!-- Bootstrap CSS (CDN) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><strong>Computing for Good</strong></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+              aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="pages/healthcare.html">Healthcare</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/education.html">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/environment.html">Environment</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About / Authors</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold">Computing that benefits society</h1>
+          <p class="lead mt-3">
+            Real-world applications of computing across healthcare, education and the environment.
+          </p>
+          <div class="d-flex gap-3 mt-3">
+            <a class="btn btn-primary btn-lg" href="pages/healthcare.html">Explore topics</a>
+            <a class="btn btn-outline-primary btn-lg" href="about.html">Meet the team</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <!-- 占位图，后续可替换 -->
+          <img class="img-fluid rounded-4 shadow-sm" src="assets/img/hero.png" alt="Computing for Good">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cards -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Healthcare</h5>
+              <p class="card-text">From diagnostics to accessibility—how computing improves patient outcomes.</p>
+              <a href="pages/healthcare.html" class="btn btn-primary">Read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Education</h5>
+              <p class="card-text">Personalised learning and inclusive tools for better classrooms.</p>
+              <a href="pages/education.html" class="btn btn-primary">Read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Environment</h5>
+              <p class="card-text">Data and AI to monitor, protect and restore ecosystems.</p>
+              <a href="pages/environment.html" class="btn btn-primary">Read more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-1">A student collaboration project — Week 4: Git Collaboration</p>
+      <small>Theme: Bootstrap 5</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (CDN) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+</html>
